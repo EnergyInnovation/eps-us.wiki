@@ -34,7 +34,10 @@ Input data updates:
     - `trans/SYVbT`
     - `elec/CCaMC` (onshore wind, solar PV, offshore wind capital costs, if you merely dragged the formulas and didn't update the cost data above)
     - `elec/SYC`
+    - `elec/SYGBSC`
     - `elec/SYSoCCtaSC`
+    - `bldgs/SYCEU`
+    - `bldgs/SYDEC`
 
 8. [Optional] Update other input variables for which you have updated data.  This may include both non-time-series variables (for instance, the O&M costs in `elec/CCaMC`) and time series variables (such as most of the energy use variables).  This step is not required simply to advance the first simulated year, but it is often best to update to the latest version of input data sources at the same time as the start year is advanced.
 
