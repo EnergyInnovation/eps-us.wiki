@@ -5,6 +5,7 @@ A number of tasks are required when updating an existing model to a new version.
 1. All functional structure updates have been made in `EPS.mdl`
 2. All necessary input data updates have been made in `InputData`, and `acronymn-key.xlsx` has been updated accordingly
 3. All reference scenarios are complete in `.cin` files, with associated policy schedules in `InputData/plcy-schd/FoPITY`
+4. `Scenario_BAU.cin` contains the same settings that are specified in the input variables for any levers that are set to non-zero values in the BAU case and are exposed in the web interface (principally `ctrl-settings/GDPGR` and `ctrl-settings/GRA`)
 4. All necessary updates have been made to `WebAppData.xlsx` (e.g. for new or changed policy levers, graphs, targets, or reference scenario names)
 5. All necessary updated have been made to the Python scripts (most commonly, updating policy lists in `CreateCombinationsScript.py` and `CreateContributionTestScript.py`)
 
