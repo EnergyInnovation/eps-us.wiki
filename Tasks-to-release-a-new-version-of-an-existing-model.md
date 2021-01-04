@@ -1,5 +1,7 @@
 A number of tasks are required when updating an existing model to a new version.  The largest number of tasks are required to update the U.S. model to a new version, as other regions typically inherit certain files (such as the core model files, `EPS.mdl` and `EPS.vpmx`) from the U.S. version.  Therefore, to be comprehensive, this checklist is based on an update of the U.S. model from one core version number to another, but a majority of these tasks will also be required to update non-U.S. regions.
 
+Note that if you are creating the first-ever release of a new EPS region, you must also do the tasks listed in [Tasks to release the first version of a new model](Tasks-to-release-the-first-version-of-a-new-model).
+
 ## Prerequisites
 
 1. All functional structure updates have been made in `EPS.mdl`
