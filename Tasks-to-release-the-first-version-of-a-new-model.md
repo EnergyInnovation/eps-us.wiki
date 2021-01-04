@@ -7,3 +7,5 @@ To release the first version of a new EPS model (i.e. the first release of a par
 3. Web Developer: Add the region to the region selector used on each region's landing page.
 
 4. Web Developer: Add the region to the global landing page.  This typically requires adding a pin to the map, as well as adding the region to the list of links on the left side, and if the region is not contained within another region, updating the bar graph at the right.
+
+5. Web Developer: Add Pingdom monitoring to the new server.
