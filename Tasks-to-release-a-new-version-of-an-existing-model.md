@@ -38,7 +38,7 @@ _Tip: Check to ensure all updates from all branches are merged into the `develop
 ## Tasks in Sourcetree (or other Git client)
 
 1. Ensure all changes from all steps above are reflected in the latest commit in the `develop` branch and pushed to GitHub
-2. Check out the `release` branch, then merge the `develop` branch into the `release` branch.  Resolve any merge conflicts, usually in favor of the `develop` branch (i.e. "theirs")
+2. Check out the `release` or `master` branch, then merge the `develop` branch into the `release` or `master` branch.  Resolve any merge conflicts, usually in favor of the `develop` branch (i.e. "theirs")
 3. Tag the latest commit in the release branch with the version number and push the tag to GitHub.  Most releases use three-part numbers, like `2.1.1` or `3.0.0`.  Data-only revisions (model releases that do not include any changes to `EPS.mdl`) increment a fourth number, starting at "1".  For example, if the first release of a region's model is `2.1.1`, after a data-only revision, the release number will be `2.1.1.1`.
 
 ## Tasks in GitHub (via web browser)
