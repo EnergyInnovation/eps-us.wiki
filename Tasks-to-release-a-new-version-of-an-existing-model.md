@@ -6,12 +6,12 @@ A number of tasks are required when updating an existing model to a new version.
 2. All necessary input data updates have been made in `InputData`, and `acronymn-key.xlsx` has been updated accordingly
 3. All reference scenarios are complete in `.cin` files, with associated policy schedules in `InputData/plcy-schd/FoPITY`
 4. `Scenario_BAU.cin` contains the same settings that are specified in the input variables for any levers that are set to non-zero values in the BAU case and are exposed in the web interface (principally `ctrl-settings/GDPGR` and `ctrl-settings/GRA`)
-4. All necessary updates have been made to `WebAppData.xlsx` (e.g. for new or changed policy levers, graphs, targets, or reference scenario names)
-5. All necessary updated have been made to the Python scripts (most commonly, updating policy lists in `CreateCombinationsScript.py` and `CreateContributionTestScript.py`)
+5. All necessary updates have been made to `WebAppData.xlsx` (e.g. for new or changed policy levers, graphs, targets, or reference scenario names)
+6. All necessary updated have been made to the Python scripts (most commonly, updating policy lists in `CreateCombinationsScript.py` and `CreateContributionTestScript.py`)
 
 _Tip: Check to ensure all updates from all branches are merged into the `develop` branch in your Git client._
 
-## Tasks in Vensim (only for core software development)
+## Tasks in Vensim _(only for core software development in U.S. national model)_
 
 1. Update the version number in the comment in the upper left corner of the `Structural Overview` sheet
 2. Run a unit check (ctrl-U) and resolve any errors
@@ -23,9 +23,15 @@ _Tip: Check to ensure all updates from all branches are merged into the `develop
 
 ## Tasks in Other Files in Model Package
 
-1. Update the version string in `InputData/version.txt`
+1. Update the version string in `InputData/version.txt` (this string typically contains only three numbers, which correspond to model structural changes, omitting any "data-only revision" fourth number)
 2. If any input variables were added or removed, update the file list in the `CSV Export Tool.xlsm`
-3. _[Optional]_ Update `Cost Curve Generator.xlsx` to contain data from the latest version of the model and the reference scenario of your choice
+3. If present, remove the `Cost Curve Generator.xlsx` file, as we no longer include this file in model packages, and it does not use the updated methodology the web tool uses for box widths.
+
+## Tasks using EPS Builder and Staged Web App Review
+
+1. Ensure all changes from all steps above are reflected in the latest commit in the `develop` branch and pushed to GitHub
+2. Use EPS Builder to stage the latest commit in the `develop` branch
+3. Access the staging server for this region in a web browser and review it to make sure everything looks like it is working.  If there is a problem, make the necessary corrections, then repeat all previous steps that were affected (including re-building the model using EPS Builder).
 
 ## Tasks in Sourcetree (or other Git client)
 
