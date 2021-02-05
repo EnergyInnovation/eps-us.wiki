@@ -26,6 +26,8 @@ Conflicting code in the first section of `EPS.mdl`, containing equation informat
 
 When a variable in an existing view is moved, its color changed, arrows changed, shadow variables added, or other visible changes are made to the sketch, Vensim may make changes to the sketch information for many elements in that view.  If visual changes were made to different elements of the same view in a different branch, many merge conflicts in the sketch information can result.  For example, more than 350 merge conflicts in the sketch information section of `EPS.mdl` were created when two different (non-conflicting) variables were moved and recolored, and two different new variables were added, in different test branches.
 
+![Merge Conflicts](Merge-Conflicts.png)
+
 On the other hand, when variables are recolored, moved, and added in different views, Vensim makes many changes to the sketch information, but these changes are non-conflicting, enabling easy merging.
 
 When the content of a variable's equation changes (but no visual changes were made to the sketch), a single line of sketch information changes.  This individual line will conflict if the same variable's equation was edited in each of the branches being merged.  Testing has found that it does not appear to matter which version of this one changed line of sketch info is retained and which is discarded.
