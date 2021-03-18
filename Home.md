@@ -8,3 +8,4 @@ This wiki contains some information that assists with model development. This wi
 - [Tasks to advance first simulated year](Advancing-the-First-Simulated-Year)
 - [Tasks to release a new version of an existing model](Tasks-to-release-a-new-version-of-an-existing-model)
 - [Tasks to release the first version of a new model](Tasks-to-release-the-first-version-of-a-new-model)
+- [Exporting a scenario from the web app into Vensim](Exporting-a-scenario-from-the-web-app-into-Vensim)
