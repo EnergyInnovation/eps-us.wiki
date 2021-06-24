@@ -34,7 +34,6 @@ Input data updates:
     - `trans/SYVbT`
     - `elec/CCaMC` (onshore wind, solar PV, offshore wind capital costs, if you merely dragged the formulas and didn't update the cost data above)
     - `elec/SYC`
-    - `endo-learn/SYSoCCtaSC`
     - `bldgs/SYCEU`
     - `bldgs/SYDEC`
 
