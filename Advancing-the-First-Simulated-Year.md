@@ -12,11 +12,11 @@ Editing `EPS.mdl`:
 
 3. Open the "Subscripts" control panel and edit the `Future Year` subscript.  Change the range to start with the new, first simulated year.
 
-4. Open the "Control Panel" (next to the "Subscripts" control panel mentioned above) and change the 'Start Time' on the 'Time Axis' tab. Here, "Start Time" means the first simulated year (not to be confused with "Start Year" mentioned elsewhere, which is the year prior to the first simulated year).
+4. Open the "Control Panel" (next to the "Subscripts" control panel mentioned above) and change the `Start Time` on the "Time Axis" tab. Here, "Start Time" means the first simulated year (not to be confused with "Start Year" mentioned elsewhere, which is the year prior to the first simulated year).
 
-For the Python script (FractionOfPolicyImplementedThisYear.py) saved in `InputData/plcy-schd/FoPITY`:
+For the Python script (`FractionOfPolicyImplementedThisYear.py`) saved in `InputData/plcy-schd/FoPITY`:
 
-5. Update the first year ("FirstYear") to adjust the schedules appearing in the script. After saving this change, run the Python script to update all the Excel files in the FoPITY folder.
+5. Update the first year (`FirstYear`) to adjust the schedules appearing in the script. After saving this change, run the Python script to update all the Excel files in the FoPITY folder.
 
 Input data updates:
 
