@@ -1,3 +1,25 @@
+# 2023 Update
+
+Ventana Systems has improved Vensim's file format and ability to merge changes from different versions of a .mdl file in Vensim version 9.3.5 (and possibly as far back as 9.2).  Accordingly, merging different .mdl files should be possible if the following guidelines are followed:
+
+1. Everyone who edits EPS.mdl must use a recent version of Vensim (we know Vensim 9.3.5 works and Vensim 9.0.1 does not work) with a particular set of file format settings.  One set that works (using the new Vensim GUI) is:
+    * File Format: Vensim versions 9.2 and above
+    * Equation order: Alphabetical by group
+    * Equation format: As originally entered
+    * Override sketch zoom: Autofit to screen
+    * [✓] Store user specific settings in a separate file
+    * [✓] Disable sketch pan saves
+
+2. One person works on a given sheet at a time (or in a new sheet).  There is too much risk of people moving the same variable if they’re working on the same sheet.  We can always move elements from a new sheet to one of the existing sheets immediately following a merge, so new sheets can be temporary holding places.
+
+3. You may rename a variable defined on the sheet you are working only if nobody else is currently editing a sheet that includes shadow versions of that variable.  (Moving it, recoloring it, drawing or changing arrows to/from it, and changing the equation inside it are all fine because those things don’t affect the visual appearance of its shadow copies.  Only renaming is a concern.)
+
+4. Merges of EPS.mdl should be done in GitKraken (or an equally capable merge tool) and should involve human judgment for conflict resolution.  Don’t do it blindly – look at the code and make sure the merge is being handled correctly.
+
+Below appears the original version of this page, which reflected the much poorer ability of earlier versions of Vensim to create .mdl files that could be merged.  Some of the info may still be useful.
+
+# Original Version of This Wiki Page
+
 In order to facilitate multiple developers working on core EPS model structure at once, it is necessary to be able to merge changes within the `EPS.mdl` file successfully.  This wiki page lays out guidelines for how to do this.
 
 ### Background on `EPS.mdl`
