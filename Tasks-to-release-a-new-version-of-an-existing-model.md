@@ -9,7 +9,7 @@ Note that if you are creating the first-ever release of a new EPS region, you mu
 3. All reference scenarios are complete in `.cin` files, with associated policy schedules in `InputData/plcy-schd/FoPITY`
 4. `Scenario_BAU.cin` contains the same settings that are specified in the input variables for any levers that are set to non-zero values in the BAU case and are exposed in the web interface (principally `ctrl-settings/GDPGR` and `ctrl-settings/GRA`)
 5. All necessary updates have been made to `WebAppData.xlsx` (e.g. for new or changed policy levers, graphs, targets, or reference scenario names)
-6. All necessary updated have been made to the Python scripts (most commonly, updating policy lists in `CreateCombinationsScript.py` and `CreateContributionTestScript.py`)
+6. All necessary updates have been made to the Python scripts (most commonly, updating policy lists in `CreateCombinationsScript.py` and `CreateContributionTestScript.py`)
 
 _Tip: Check to ensure all updates from all branches are merged into the `develop` branch in your Git client._
 
@@ -46,4 +46,4 @@ _Tip: Check to ensure all updates from all branches are merged into the `develop
 1. In the correct repository, go to the `Code` tab, then click the `Releases` header in the right-hand column.  You should see the tag you just created, listed above the most recent release.
 2. Click the "Draft a new release" button
 3. Enter the tag number in the "Tag version" field.  GitHub should find the tag.
-4. Enter a title and description.  The content of the description should be based on the version history details for this release, which (for the U.S. model) are located at `docs/version-history.md`.  Do not attach any binaries or other files.  Click "Publish release."
+4. Enter a title and description.  The content of the description should be based on the version history details for this release, which (for the U.S. model) are located at `docs/models/us.md` in the `eps-docs` repo.  Do not attach any binaries or other files.  Click "Publish release."
