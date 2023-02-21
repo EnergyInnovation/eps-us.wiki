@@ -1,6 +1,6 @@
-Welcome to the U.S. Energy Policy Simulator (EPS) developer wiki. For more information about the EPS project, please visit [the U.S. simulator's website](https://us.energypolicy.solutions/) or the [global EPS project homepage](https://www.energypolicy.solutions/).
+Welcome to the U.S. Energy Policy Simulator (EPS) developer wiki. For more information about the EPS project, please visit [the U.S. simulator home page](https://energypolicy.solutions/home/us/en) or the [global EPS project home page](https://energypolicy.solutions/).
 
-This wiki contains some information that assists with model development. This wiki does not include model documentation intended for users. Documentation for users is available at [the documentation site](https://us.energypolicy.solutions/docs/). The best place to start is the [EPS Introductory Video Series](https://us.energypolicy.solutions/docs/video-series.html).
+This wiki contains some information that assists with model development. This wiki does not include model documentation intended for users. Documentation for users is available at [the documentation site](https://docs.energypolicy.solutions/). The best place to start is the [EPS Introductory Video Series](https://docs.energypolicy.solutions/video-series).
 
 ## Resources for EPS Developers
 
