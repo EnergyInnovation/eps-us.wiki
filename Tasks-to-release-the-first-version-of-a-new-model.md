@@ -17,4 +17,4 @@ To release the first version of a new EPS model (i.e. the first release of a par
 
 1. Immediately before or after creating the release in GitHub, log into the EI Administrator GitHub account and change the region's repository privacy setting to "Public".  _Important Exception: Skip this step for regions where we agreed not to make the input data and model available for download, such as the China region with NCSC data and the Zhejiang region._
 
-2. Add the region to the region selector used on each region's landing page and the global landing page. Edit the `src/lib/region_cfg.json` file in the `eps-app` repo and upload it according to the instructions in the README.
+2. Add the region to the region selector used on each region's landing page and the global landing page. Edit the `static/js/region_cfg.json` file in the `eps-app` repo.
