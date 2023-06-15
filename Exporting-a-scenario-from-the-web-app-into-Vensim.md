@@ -8,6 +8,6 @@ Some partners prefer to use the web app to develop reference scenarios. You can 
  
 4. Copy the entire contents of the file. Paste it into the "Set Schedules Here" tab, retaining the source formatting.
  
-5. You can then proceed as usual to generate FoPITY CSV files and add the reference scenario to `WebAppData.xlsx`.
+5. You can then proceed as usual to generate FoPITY CSV files and add the reference scenario to `WebAppData.xlsx` in the Reference Scenarios tab.
  
 One thing you may want to look out for is that web app scenarios sometimes have duplicate years in custom policy schedules. You can find and fix this in the "Set Schedules Here" tab before saving the FoPITY CSV files.
