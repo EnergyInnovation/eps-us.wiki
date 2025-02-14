@@ -20,16 +20,24 @@ For the Python script (`FractionOfPolicyImplementedThisYear.py`) saved in `Input
 
 Input data updates:
 
-6. Update all variables that contain "Start Year" values, or which reference the start year in formulas.  (`Start Year` refers to the year prior to the first simulated year.)  These include:
+6. Update all variables that contain "Start Year" values, or which reference the start year in formulas.  (`Start Year` refers to the year prior to the first simulated year.)  These include in 4.0:
     - `trans/BCDTRtSY`
     - `trans/SYBSoEVP`
     - `trans/SYFAFE`
     - `trans/SYVbT`
     - `elec/CCaMC` (onshore wind, solar PV, offshore wind capital costs, if you merely dragged the formulas and didn't update the cost data above)
+    - `elec/BHRaSYC`
+    - `bldgs/SYCEU`
+    - `bldgs/SYDEC`
+and in 3.4:
+    - `trans/BCDTRtSY`
+    - `trans/SYFAFE`
+    - `trans/SYVbT`
+    - `elec/CCaMC` (onshore wind, solar PV, offshore wind capital costs, if you merely dragged the formulas and didn't update the cost data above)
+    - `elec/GBSC`
     - `elec/SYC`
     - `bldgs/SYCEU`
     - `bldgs/SYDEC`
-
 7. [Optional] Update other input variables for which you have updated data.  This may include both non-time-series variables (for instance, the O&M costs in `elec/CCaMC`) and time series variables (such as most of the energy use variables).  This step is not required simply to advance the first simulated year, but it is often best to update to the latest version of input data sources at the same time as the start year is advanced.
 
 8. [Optional] Update the reference scenario settings.  It is likely that the reference scenarios now fail to hit the specific emissions targets they were designed to hit, since the policies now start taking effect a year later.  (However, if the BAU emissions trajectory has improved due to input data updates, it is possible the scenarios are still sufficient or even are too strong.)  Assess how the scenarios now perform and adjust policy settings if appropriate.  Overwrite the old `.cin` files for each reference scenario you update.
