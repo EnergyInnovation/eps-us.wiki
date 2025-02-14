@@ -31,7 +31,6 @@ Input data updates:
     - `bldgs/SYDEC`
 
 and in 3.4:
-
     - `trans/BCDTRtSY`
     - `trans/SYFAFE`
     - `trans/SYVbT`
