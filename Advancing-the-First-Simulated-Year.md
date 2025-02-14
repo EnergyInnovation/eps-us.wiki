@@ -30,7 +30,7 @@ Input data updates:
     - `bldgs/SYCEU`
     - `bldgs/SYDEC`
 
-,and in 3.4:
+    , and in 3.4:
     - `trans/BCDTRtSY`
     - `trans/SYFAFE`
     - `trans/SYVbT`
