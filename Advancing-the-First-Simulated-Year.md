@@ -22,13 +22,22 @@ Input data updates:
 
 6. Update all variables that contain "Start Year" values, or which reference the start year in formulas.  (`Start Year` refers to the year prior to the first simulated year.)  These include in 4.0:
     - `trans/BCDTRtSY`
-    - `trans/SYBSoEVP`
+    - `trans/SYBCbVT`
+    - `trans/SYNoEVC`
     - `trans/SYFAFE`
     - `trans/SYVbT`
+    - `trans/BPP`
     - `elec/CCaMC` (onshore wind, solar PV, offshore wind capital costs, if you merely dragged the formulas and didn't update the cost data above)
     - `elec/BHRaSYC`
+    - `elec/GBSC`
+    - `elec/SYPEL`
+    - `elec/SYSHECF`
+    - `elec/SYTaDC`
     - `bldgs/SYCEU`
     - `bldgs/SYDEC`
+    - `endo-learn/BCSG`
+    - `endo-learn/BGBSC`
+
 
     , and in 3.4:
     - `trans/BCDTRtSY`
