@@ -28,6 +28,7 @@ _Tip: Check to ensure all updates from all branches are merged into the `develop
 1. Update the version string in `InputData/version.txt` (this string typically contains only three numbers, which correspond to model structural changes, omitting any "data-only revision" fourth number)
 2. If any input variables were added or removed, update the file list in the `CSV Export Tool.xlsm`
 3. If present, remove the `Cost Curve Generator.xlsx` file, as we no longer include this file in model packages, and it does not use the updated methodology the web tool uses for box widths.
+4. For non-U.S. regions on versions `4.0` and above, copy over the latest `spec.json` file from the U.S. model on the same version number.
 
 ## Tasks using EPS Builder and Staged Web App Review
 
