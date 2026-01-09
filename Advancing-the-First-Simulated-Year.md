@@ -20,7 +20,7 @@ For the Python script (`FractionOfPolicyImplementedThisYear.py`) saved in `Input
 
 Input data updates:
 
-6. Update all variables that contain "Start Year" values, or which reference the start year in formulas.  (`Start Year` refers to the year prior to the first simulated year.)  These include in 4.0:
+6. Update all variables that contain "Start Year" values, or which reference the start year in formulas.  (`Start Year` refers to the year prior to the first simulated year.)  These include in 4.0.5:
     - `trans/BCDTRtSY`
     - `trans/SYBCbVT`
     - `trans/SYNoEVC`
@@ -29,6 +29,7 @@ Input data updates:
     - `trans/BPP`
     - `elec/CCaMC` (onshore wind, solar PV, offshore wind capital costs, if you merely dragged the formulas and didn't update the cost data above)
     - `elec/BHRaSYC`
+    - `elec/BCpUC` (if you left future years as 0 to enable endogenous learning)
     - `elec/GBSC`
     - `elec/SYPEL`
     - `elec/SYSHECF`
@@ -37,6 +38,7 @@ Input data updates:
     - `bldgs/SYDEC`
     - `endo-learn/BCSG`
     - `endo-learn/BGBSC`
+    - consider updating all IO variables that are not time series, e.g. BAU value added in io-model/BVAbIC
 
 
     , and in 3.4:
