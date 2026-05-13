@@ -38,6 +38,7 @@ Input data updates:
     - `bldgs/SYDEC`
     - `endo-learn/BCSG`
     - `endo-learn/BGBSC`
+    - `ctrl-settings/MV`
     - consider updating all IO variables that are not time series, e.g. BAU value added in io-model/BVAbIC
 
 
