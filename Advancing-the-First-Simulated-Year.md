@@ -20,7 +20,7 @@ For the Python script (`FractionOfPolicyImplementedThisYear.py`) saved in `Input
 
 Input data updates:
 
-6. Update all variables that contain "Start Year" values, or which reference the start year in formulas.  (`Start Year` refers to the year prior to the first simulated year.)  These include in 4.0.5:
+6. Update all variables that contain "Start Year" values, or which reference the start year or an initial/first year in formulas.  (`Start Year` refers to the year prior to the first simulated year.)  These include in 4.0.5:
     - `trans/BCDTRtSY`
     - `trans/SYBCbVT`
     - `trans/SYNoEVC`
