@@ -40,6 +40,7 @@ Input data updates:
     - `endo-learn/BGBSC`
     - `ctrl-settings/MV`
     - `plcy-schd/FYIbFP`
+    - `plcy-schd/NBFYIbFP`
     - consider updating all IO variables that are not time series, e.g. BAU value added in io-model/BVAbIC
 
 
